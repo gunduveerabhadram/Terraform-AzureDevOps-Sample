@@ -1,7 +1,8 @@
 resource "azurerm_resource_group" "example" {
-  name     = "${var.prefix}-rg"
-  location = var.location
+  name     = "1-80389a28-playground-sandbox"
+  location = "South Central US"
 }
+
 
 resource "azurerm_virtual_network" "main" {
   name                = "${var.prefix}-network"
